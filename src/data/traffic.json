@@ -1,0 +1,47 @@
+{
+  "profiles": {
+    "normal": {
+      "local": 1.0,
+      "arterial": 1.0,
+      "serra": 1.0,
+      "urbana": 1.0,
+      "periférica": 1.0,
+      "_default": 1.0
+    },
+
+    "hora_ponta_manha": {
+      "local": 1.4,
+      "arterial": 1.3,
+      "serra": 1.1,
+      "urbana": 1.6,
+      "periférica": 1.2,
+      "_default": 1.3
+    },
+
+    "hora_ponta_tarde": {
+      "local": 1.5,
+      "arterial": 1.4,
+      "serra": 1.1,
+      "urbana": 1.7,
+      "periférica": 1.3,
+      "_default": 1.4
+    },
+
+    "noite": {
+      "local": 0.8,
+      "arterial": 0.9,
+      "serra": 1.0,
+      "urbana": 0.7,
+      "periférica": 0.9,
+      "_default": 0.9
+    }
+  },
+
+  "rules": {
+    "0-6": "noite",
+    "6-10": "hora_ponta_manha",
+    "10-17": "normal",
+    "17-20": "hora_ponta_tarde",
+    "20-24": "normal"
+  }
+}

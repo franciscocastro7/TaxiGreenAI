@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ICE01",
+    "kind": "ice",
+    "capacity": 4,
+    "cost_per_km": 0.15,
+    "emissions_g_per_km": 180,
+    "autonomy_km": 15,
+    "autonomy_current_km": 15
+  },
+  {
+    "id": "ICE02",
+    "kind": "ice",
+    "capacity": 4,
+    "cost_per_km": 0.16,
+    "emissions_g_per_km": 190,
+    "autonomy_km": 18,
+    "autonomy_current_km": 18
+  },
+  {
+    "id": "ICE03",
+    "kind": "ice",
+    "capacity": 5,
+    "cost_per_km": 0.14,
+    "emissions_g_per_km": 170,
+    "autonomy_km": 20,
+    "autonomy_current_km": 20
+  },
+  {
+    "id": "EV01",
+    "kind": "ev",
+    "capacity": 3,
+    "cost_per_km": 0.06,
+    "emissions_g_per_km": 15,
+    "autonomy_km": 12,
+    "autonomy_current_km": 12
+  },
+  {
+    "id": "EV02",
+    "kind": "ev",
+    "capacity": 4,
+    "cost_per_km": 0.05,
+    "emissions_g_per_km": 10,
+    "autonomy_km": 14,
+    "autonomy_current_km": 14
+  },
+  {
+    "id": "EV03",
+    "kind": "ev",
+    "capacity": 2,
+    "cost_per_km": 0.07,
+    "emissions_g_per_km": 20,
+    "autonomy_km": 10,
+    "autonomy_current_km": 10
+  }
+]
